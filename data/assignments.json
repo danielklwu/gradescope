@@ -101,8 +101,8 @@
       "course": "14-741",
       "dueDate": "20261201T235900Z",
       "lateDueDate": "20261204T235900Z",
-      "link": "https://www.gradescope.com/courses/1362116",
-      "submitted": false
+      "link": "https://www.gradescope.com/courses/1362116/assignments/9098428/submissions/452750133",
+      "submitted": true
     }
   ],
   "14757": [
@@ -136,6 +136,14 @@
       "dueDate": "20260909T210000Z",
       "lateDueDate": null,
       "link": "https://www.gradescope.com/courses/1361737/assignments/8444069/submissions/423359520",
+      "submitted": true
+    },
+    {
+      "title": "L24 Quiz",
+      "course": "14757",
+      "dueDate": "20261202T210000Z",
+      "lateDueDate": null,
+      "link": "https://www.gradescope.com/courses/1361737/assignments/8444070/submissions/452711938",
       "submitted": true
     },
     {
