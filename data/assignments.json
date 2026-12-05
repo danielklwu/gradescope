@@ -345,6 +345,22 @@
       "lateDueDate": null,
       "link": "https://www.gradescope.com/courses/1361737/assignments/8444096/submissions/new",
       "submitted": false
+    },
+    {
+      "title": "Code Discussion 1",
+      "course": "14757",
+      "dueDate": "20261204T150000Z",
+      "lateDueDate": null,
+      "link": "https://www.gradescope.com/courses/1361737/assignments/8585625/submissions/426919318",
+      "submitted": true
+    },
+    {
+      "title": "Code Discussion 2",
+      "course": "14757",
+      "dueDate": "20261204T150000Z",
+      "lateDueDate": null,
+      "link": "https://www.gradescope.com/courses/1361737",
+      "submitted": false
     }
   ],
   "14763/18763": [
